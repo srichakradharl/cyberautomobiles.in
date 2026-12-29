@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #182230;
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .container-corporate {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary-orange {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-racing px-6 py-3 font-sans text-sm font-semibold text-white shadow-cta transition-all duration-200 hover:-translate-y-0.5 hover:bg-racing-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-racing focus-visible:ring-offset-2 active:translate-y-0;
+  }
+
+  .btn-primary-navy {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-navy px-6 py-3 font-sans text-sm font-semibold text-white shadow-corporate transition-all duration-200 hover:-translate-y-0.5 hover:bg-navy-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 active:translate-y-0;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/35 bg-white/10 px-6 py-3 font-sans text-sm font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-white/70 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-navy-deep;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-navy/20 bg-white px-6 py-3 font-sans text-sm font-semibold text-navy transition-all duration-200 hover:border-navy hover:bg-navy-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2;
+  }
+
+  .card-corporate {
+    @apply rounded-2xl border border-surface-border bg-white shadow-corporate transition-all duration-300;
+  }
+
+  .card-corporate-interactive {
+    @apply card-corporate hover:-translate-y-1 hover:border-navy/20 hover:shadow-corporate-hover;
+  }
+}
